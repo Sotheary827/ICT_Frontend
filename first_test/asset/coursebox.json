@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "UX/UI Design"
+  },
+  {
+    "id": 2,
+    "title": "C# Programming"
+  },
+  {
+    "id": 3,
+    "title": "Excel Advanced"
+  },
+  {
+    "id": 4,
+    "title": "Web Development Frontend"
+  },
+  {
+    "id": 5,
+    "title": "Power BI"
+
+  },
+  {
+    "id": 6,
+    "title": "React js"
+
+  },
+  {
+    "id": 7,
+    "title": "Python"
+
+  },
+  {
+    "id": 8,
+    "title": "Data analyze"
+
+  },
+  {
+    "id": 9,
+    "title": "Microsoft Office"
+
+  },
+  {
+    "id": 10,
+    "title": "Data science"
+
+  },
+  {
+    "id": 11,
+    "title": "Graphic design"
+
+  },
+  {
+    "id": 12,
+    "title": "Digital marketing"
+  }
+]

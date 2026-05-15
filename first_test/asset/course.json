@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Data Science and Machine Learning",
+    "price": 160,
+    "image": "/first_test/asset/images/ML.jpg"
+  },
+  {
+    "id": 2,
+    "title": "C# Programming",
+    "price": 120,
+    "image": "/first_test/asset/images/lanCsharp.jpg"
+  },
+  {
+    "id": 3,
+    "title": "C++ Programming",
+    "price": 110,
+    "image": "/first_test/asset/images/C-Programming-Basics-01.png"
+  },
+  {
+    "id": 4,
+    "title": "Web Development Frontend",
+    "price": 120,
+    "image": "/first_test/asset/images/front-end-web-developer-html-css-bootstrap.png"
+  },
+  {
+    "id": 5,
+    "title": "Web Development Backend",
+    "price": 140,
+    "image": "/first_test/asset/images/back-end-development.webp"
+  },
+  {
+    "id": 6,
+    "title": "Graphic Design",
+    "price": 120,
+    "image": "/first_test/asset/images/GraphicDesign.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Python Language",
+    "price": 110,
+    "image": "/first_test/asset/images/python.webp"
+  },
+  {
+    "id": 8,
+    "title": "Java Programming",
+    "price": 120,
+    "image": "/first_test/asset/images/Java-Programimi-14-min-scaled.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Excel Advanced",
+    "price": 120,
+    "image": "/first_test/asset/images/Excel.webp"
+  }
+  
+  
+]
